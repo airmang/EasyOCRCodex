@@ -1,0 +1,10 @@
+easyocr
+opencv-python
+pyqt6
+pdf2image
+pillow
+pandas
+openpyxl
+numpy
+pydantic
+python-dotenv

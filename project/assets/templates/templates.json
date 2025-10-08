@@ -1,0 +1,43 @@
+{
+  "templates": [
+    {
+      "id": "sample_form",
+      "name": "샘플 양식",
+      "base_image_path": "assets/templates/sample_a4_form.png",
+      "dpi": 300,
+      "page_size": "A4",
+      "fields": [
+        {
+          "id": "field_name",
+          "name": "이름",
+          "rect": {"x": 160, "y": 320, "width": 920, "height": 140},
+          "type": "TEXT"
+        },
+        {
+          "id": "field_grade",
+          "name": "학년",
+          "rect": {"x": 160, "y": 520, "width": 920, "height": 140},
+          "type": "GRADE"
+        },
+        {
+          "id": "field_phone",
+          "name": "연락처",
+          "rect": {"x": 160, "y": 720, "width": 920, "height": 140},
+          "type": "PHONE"
+        },
+        {
+          "id": "field_address",
+          "name": "주소",
+          "rect": {"x": 160, "y": 920, "width": 920, "height": 200},
+          "type": "ADDRESS"
+        },
+        {
+          "id": "field_agree",
+          "name": "보호자 동의",
+          "rect": {"x": 940, "y": 1120, "width": 200, "height": 200},
+          "type": "CHECK"
+        }
+      ]
+    }
+  ]
+}
